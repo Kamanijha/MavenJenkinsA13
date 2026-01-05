@@ -30,11 +30,14 @@
     <version>7.10.2</version>
    
 </dependency>
+
+<!--
   	<dependency>
   		<groupId>org.automationwithpiyush</groupId>
   		<artifactId>basic-selenium-a13</artifactId>
   		<version>0.0.1</version>
   	</dependency>
+  	-->
   	
   	<!-- https://mvnrepository.com/artifact/com.aventstack/extentreports -->
 		<dependency>
